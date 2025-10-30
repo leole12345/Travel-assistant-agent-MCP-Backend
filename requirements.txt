@@ -1,0 +1,16 @@
+aiohttp==3.12.14
+dashscope==1.23.8
+fastapi==0.116.1
+fastmcp==2.11.3
+keyboard==0.13.5
+markdown2==2.5.3
+numexpr==2.11.0
+openai==1.99.9
+playwright==1.54.0
+PyAudio==0.2.14
+pydantic==2.11.7
+python-dotenv==1.1.1
+pytz==2025.2
+Requests==2.32.4
+rich==13.9.4
+uvicorn==0.35.0
